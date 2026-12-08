@@ -1,0 +1,5 @@
+{
+  "name": "prompt-tab",
+  "owner": { "name": "NateWeb3AI" },
+  "plugins": [{ "name": "prompt-tab", "source": "./" }]
+}

@@ -1,0 +1,5 @@
+node_modules/
+*.log
+# personal demo data: screenshots, translated prompt labels
+demo/out/
+demo/labels-*.json

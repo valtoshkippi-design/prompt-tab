@@ -1,0 +1,7 @@
+{
+  "name": "prompt-tab",
+  "version": "0.1.0",
+  "description": "A band above the Claude Code prompt with what this prompt and this session cost, from your local logs",
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

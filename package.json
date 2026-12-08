@@ -1,0 +1,35 @@
+{
+  "name": "prompt-tab",
+  "version": "0.1.0",
+  "description": "See what each Claude Code prompt cost: reads your local transcripts, no API key, nothing leaves your machine.",
+  "bin": {
+    "prompt-tab": "bin/prompt-tab.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "cost",
+    "tokens",
+    "cli",
+    "terminal"
+  ],
+  "license": "MIT",
+  "author": "NateWeb3AI (https://x.com/NateWeb3AI)",
+  "homepage": "https://github.com/valtoshkippi-design/prompt-tab#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/valtoshkippi-design/prompt-tab.git"
+  },
+  "bugs": {
+    "url": "https://github.com/valtoshkippi-design/prompt-tab/issues"
+  }
+}
