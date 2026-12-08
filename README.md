@@ -55,13 +55,16 @@ This repository is also a Claude Code plugin. It puts one line above the prompt 
 
 The prompt's cost turns from green to amber to red as it grows, and so does the context bar. It refreshes every 4 seconds. I tested it in the desktop app's Code tab; the terminal draws the same band, but I haven't tried it there yet.
 
-Install it at the prompt of a terminal Claude Code session:
+Install it with two commands in any terminal (PowerShell, bash, zsh). They work even if you only use the desktop app, because `npx` fetches the Claude Code CLI just for this:
 
 ```
-/plugin install prompt-tab --marketplace valtoshkippi-design/prompt-tab
+npx -y @anthropic-ai/claude-code plugin marketplace add valtoshkippi-design/prompt-tab
+npx -y @anthropic-ai/claude-code plugin install prompt-tab@prompt-tab --scope user
 ```
 
-Answer `y` to add the marketplace, then pick a scope (user scope puts it in every session). From a shell: `claude plugin install prompt-tab --marketplace valtoshkippi-design/prompt-tab`. In the desktop app, where `/plugin` does not run: click + next to the prompt box, then Plugins, Add marketplace with `valtoshkippi-design/prompt-tab`, then Add plugin.
+Then open a new session. If you have the `claude` command already, drop the `npx -y @anthropic-ai/claude-code` part, or run `/plugin install prompt-tab@prompt-tab` inside a terminal session after adding the marketplace.
+
+To remove it: `npx -y @anthropic-ai/claude-code plugin uninstall prompt-tab@prompt-tab`.
 
 The plugin runs `node` from this repository, so Node.js 18 or newer has to be on your PATH.
 
