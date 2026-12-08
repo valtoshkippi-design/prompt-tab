@@ -1,5 +1,17 @@
 {
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "prompt-tab",
+  "description": "See what each Claude Code prompt cost",
   "owner": { "name": "NateWeb3AI" },
-  "plugins": [{ "name": "prompt-tab", "source": "./" }]
+  "plugins": [
+    {
+      "name": "prompt-tab",
+      "description": "A band above the Claude Code prompt with what this prompt and this session cost, from your local logs",
+      "version": "0.1.0",
+      "author": { "name": "NateWeb3AI" },
+      "category": "productivity",
+      "homepage": "https://github.com/valtoshkippi-design/prompt-tab",
+      "source": "./"
+    }
+  ]
 }
